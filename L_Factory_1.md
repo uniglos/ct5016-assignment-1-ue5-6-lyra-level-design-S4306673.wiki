@@ -1,11 +1,9 @@
-## First Iteration
-
-### First Draft
+## First Draft
 /images of L_Factory_1/
 I have placed a weapon spawner in each spawn point as well as a health pick up to aid each team. I also placed a weapon pick up inside the vat and on the assembly line. 
 I created some static meshes for mechanical arms to add to the theme of the level as well as panels suspended on a panel line.
 
-### Feedback Response
+## Feedback Response
 <img width="704" height="246" alt="image" src="https://github.com/user-attachments/assets/05ac76a8-26b7-4541-8211-c66b7adf3751" />
 
 The theme was generally averagely liked with 21/25 rating a 3 or higher. This tells me there is still room to improve.
