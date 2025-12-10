@@ -4,7 +4,7 @@
 
  In my first design of my level, I had a single factory room with a raise assembly line and stairs to access them. As well as an office room and lab off-side for spawning. I planned for large vats to be placed in the middle of the room to provide cover against fire.
 
-# First Draft
+# First Iteration
 
 ## Spawners
 
