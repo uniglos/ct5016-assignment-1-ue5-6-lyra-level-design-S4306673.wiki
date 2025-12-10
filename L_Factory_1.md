@@ -23,18 +23,52 @@ Inside the box is a staircase to access the top floor which provides a window to
 In the second spawn location, similarly to spawn 1, have a room allocated to spawning a team. In this case, the second spawn point is in the laboratory with a health pick up inside. To make it clearer that the room is supposed to be laboratory, I have added a table with Bunsen burners to help represent this. In addition to the exit door, this is a staircase leading to an observation area where they can also shoot enemies long-range.
 
 ## Observation Area
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/f32d9c99-b7b9-4dfb-b24d-7b931f2ac285" />
+
+The observations windows, accessible via the Laboratory, uses 2 room above the main floor to shoot people from above. In these rooms, there is a health pick up in one and a rifle. To reach the weapon the player must jump across the gap which will, in future iterations, have panels moving across the gap increasing the difficulty.
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/37d0dff7-0375-4777-8c84-bfc0925bc3d3" />
 
 ## Assembly Line
+<img width="1131" height="378" alt="image" src="https://github.com/user-attachments/assets/180c8b65-2aca-4ce2-84a1-86108b9a7b6a" />
+
+My first iteration of the assembly line is a 2 level line with mechanical arms working on building ability spawners. I have used teleporters to easily travel between to two levels.
 
 ### Mechanical Arms
+<img width="287" height="307" alt="image" src="https://github.com/user-attachments/assets/9440ec1a-f866-4502-bc0e-72340c7fe7da" />
+
+Using brush objects, I created a mechanical arm which I turned into a static mesh to spawn at multiple arms along my assembly line.
 
 ## Cover
+### Vat
+<img width="1543" height="749" alt="image" src="https://github.com/user-attachments/assets/5c7112b5-4c5a-484b-a780-98fa8a8728f3" />
+
+text
+
+### Forklift
+<img width="884" height="327" alt="image" src="https://github.com/user-attachments/assets/8fd32fd1-f2a3-427d-88ec-5cd158a59125" />
+
+I chose to include forklifts as they fit the theme. These provide cover across the main floor area to aid players in closer combat.
 
 ### Metal Panels
+<img width="1325" height="522" alt="image" src="https://github.com/user-attachments/assets/36347797-20b7-4006-89ed-da13d14d8ec6" />
+
+text
 
 ## Lorries
+<img width="907" height="419" alt="image" src="https://github.com/user-attachments/assets/6cc38342-2b6f-419e-a1bf-ece0ae09d147" />
 
+text
 ## Underground
+
+### Entrance
+<img width="899" height="535" alt="image" src="https://github.com/user-attachments/assets/ed6e9908-7385-4abb-bbad-a86ed017d647" />
+
+text 
+
+### Tunnel
+<img width="589" height="526" alt="image" src="https://github.com/user-attachments/assets/a8d76d4b-6db6-4e35-8678-d97a7acd5275" />
+
+text
 
 # Feedback Response
 ## Theme
