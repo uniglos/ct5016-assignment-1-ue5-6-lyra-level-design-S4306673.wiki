@@ -7,24 +7,49 @@ In my new floor plan, I have moved the laboratory around the building and change
 # Second Iteration
 
 ## Spawners
-
 ### Laboratory Spawn
+<img width="879" height="375" alt="image" src="https://github.com/user-attachments/assets/805b8c7b-871c-4700-9000-579e0f33542a" />
+
+teleporter to observatory, random teleporter
 
 ### Cargo Containers
+<img width="866" height="631" alt="image" src="https://github.com/user-attachments/assets/73c40616-ecff-4212-8ec0-911d00d6c443" />
+
+text
 
 ### Storage
+<img width="919" height="628" alt="image" src="https://github.com/user-attachments/assets/370d15c5-d8b6-4d2b-8063-6b3194c20058" />
+
+sm_storageshelves
+<img width="1031" height="823" alt="image" src="https://github.com/user-attachments/assets/f4ec386c-fc99-43ba-8797-cd0da46fca92" />
+
+ramps
 
 ### Assembly Line
+<img width="683" height="585" alt="image" src="https://github.com/user-attachments/assets/80be961a-c7ba-48b0-9769-ca3d78e7bd10" />
 
-## Observation Area
-
-## Cover
+expanded, slope
 
 ## Weapon Positions
+<img width="802" height="780" alt="image" src="https://github.com/user-attachments/assets/f4c3f59c-2516-49ee-b121-3b2429e80279" />
+
+<img width="1326" height="784" alt="image" src="https://github.com/user-attachments/assets/a3c1b07e-0312-4135-8d1e-7484f96c5d69" />
+
+<img width="1021" height="987" alt="image" src="https://github.com/user-attachments/assets/ea995cb8-617a-40b1-ae31-5fb369e69c5b" />
+
+lorry, cargo, storage shelf, 
 
 ## Underground
+<img width="976" height="783" alt="image" src="https://github.com/user-attachments/assets/fd80e26f-e2bc-4328-8716-be1d774d45e4" />
+
+corner
 
 ## Lift
+<img width="735" height="565" alt="image" src="https://github.com/user-attachments/assets/d5d15ce5-a44c-4bdf-a595-7aaaeb278e35" />
+
+<img width="557" height="394" alt="image" src="https://github.com/user-attachments/assets/9f706afa-d0b8-478a-8de3-aaf8c4c02466" />
+
+changed from stairs
 
 # Feedback from Playtest 2
 
