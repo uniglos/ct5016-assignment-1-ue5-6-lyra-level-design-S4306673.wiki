@@ -18,7 +18,7 @@ Inside the box is a staircase to access the top floor which provides a window to
 
 ### Spawn 2
 
-<img width="1684" height="786" alt="image" src="https://github.com/user-attachments/assets/ed7f56f5-882d-4867-afbc-9e41d6958f4b" />
+<img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/ed7f56f5-882d-4867-afbc-9e41d6958f4b" />
 
 In the second spawn location, similarly to spawn 1, have a room allocated to spawning a team. In this case, the second spawn point is in the laboratory with a health pick up inside. To make it clearer that the room is supposed to be laboratory, I have added a table with Bunsen burners to help represent this. In addition to the exit door, this is a staircase leading to an observation area where they can also shoot enemies long-range.
 
