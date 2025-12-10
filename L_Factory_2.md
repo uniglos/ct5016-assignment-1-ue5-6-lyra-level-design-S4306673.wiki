@@ -13,18 +13,22 @@ In my new floor plan, I have moved the laboratory around the building and change
 
 From the previous playtest, the opinion of the level as improved with the majority rating 4 stars.
 
+### Spawn
 <img width="756" height="278" alt="image" src="https://github.com/user-attachments/assets/e91adf38-c3ac-4e68-ab0e-8e014a90ea13" />
 
 More people have found the spawn positions to be good. Still some reports of spawn camping and in need of another spawn point.
 
+### Weapons
 <img width="743" height="277" alt="image" src="https://github.com/user-attachments/assets/6129fccf-4bcf-4b4c-9533-7ab306cc6106" />
 
 People had responded well to the increase of weapon spawn but upon elaboration, some people had still asked for additional weapons as opposed to the default.
 
+### Health
 <img width="747" height="266" alt="image" src="https://github.com/user-attachments/assets/e6501003-b1e0-44b3-b124-b76d3b1405c1" />
 
 Health however seemed to be lacking in some areas. Some have reported that they didn't find many health packs around.
 
+### Experience
 <img width="519" height="641" alt="image" src="https://github.com/user-attachments/assets/a9941297-f017-4cd9-8e65-e146515bb4df" />
 
 When asked about their favourite moment, many had enjoyed the teleporters, specifically the "Broken" one in the lab that sends you to a random teleporter. 
@@ -36,6 +40,7 @@ While people did enjoy the teleporters, the victims of the teleporter did not. T
 
 Another comment made was about the metal panels used as cover, specifically about their lack of movement. I had thought about getting them to move but encountered an error so ultimately  removed that function from the level but will look at it again for my final iteration. I feel this would add an element of temporary cover as the panels with move along from your position.
 
+### Exploration
 <img width="749" height="318" alt="image" src="https://github.com/user-attachments/assets/80900b00-283a-4679-94eb-297eba5d83e0" />
 
 Asking about the areas that people had explored had given me some useful information. 
@@ -50,6 +55,11 @@ When asked if they had explored any areas such as the laboratory, outside or the
 
 The lift had been visited by very few people. My assumption is because it is rather hidden, tucked away in the corner of the room, and people would rather dash up than use the lift due to ease. I could change this by removing or reducing the upwards ability of the dash, forcing the players to use the lift but I feel that would not be popular and would result in people negating the assembly line and rails. i could add a decal of a lift sign, highlighting it existence if people wish to use it.
 
+<img width="746" height="234" alt="image" src="https://github.com/user-attachments/assets/df738a01-7880-4589-b706-7ec1608cc515" />
+
+42% of people had said they had mostly stayed in the main room with 53% explorer other areas. 60% of those people tried to look everywhere. This data tells me that people want to explore the level and mostly find it easy to navigate. From this, I could make it clearer that there are other rooms to explore and where they are. I could use decal to highlight the entrances to the other rooms.
+
+### Additions
 <img width="503" height="880" alt="image" src="https://github.com/user-attachments/assets/cb7f33e8-ccea-4286-82a2-7b830b86af99" />
 
 When asked what people would like to see added to the level, some people had asked to see the metal panels move, better visuals for the outside area and improved lighting. For improved visuals I have asked what people would like added to the outside, thinking along the line of trucks dropping deliveries. 
@@ -57,16 +67,18 @@ My ideas to change the lighting would be to set the time of day to dusk, adding 
 
 People have also asked to see more spawn points and for the bounce pads to go higher. I can easily adjust the bounce pads to reach the rails, varying in heights. I have been thinking about adding an additional spawn point outside once additional outside environment has been made. 
 
-<img width="477" height="850" alt="image" src="https://github.com/user-attachments/assets/35801d15-67e6-4d09-a86a-1e9177310daa" />
-
-Melee's high damage still persists as an issue which I need to remove. A small number of people had shown disinterest in the outside spawn or the central vat. I don't plan to remove the outside area, but I hope that after adding the other outside spawn point and updating the environment, people will hope to keep the outside as a new battle area.
-
 <img width="523" height="429" alt="image" src="https://github.com/user-attachments/assets/d7697bde-1131-49fd-bf6b-a9aca8d17ba9" />
 
 Building on the idea of adding to the outside, I had asked what people would like to see. Most people had suggested either truck or cover. I do plan to add trucks into the level, scattered around to be used as cover and have a spawn point, health and weapon pick ups inside various trucks. 
 
 A good suggestion I received was to fence off the map. I figured potted bushes would be an appropriate item to use to fence of the outside area.
 
+### Reductions
+<img width="477" height="850" alt="image" src="https://github.com/user-attachments/assets/35801d15-67e6-4d09-a86a-1e9177310daa" />
+
+Melee's high damage still persists as an issue which I need to remove. A small number of people had shown disinterest in the outside spawn or the central vat. I don't plan to remove the outside area, but I hope that after adding the other outside spawn point and updating the environment, people will hope to keep the outside as a new battle area.
+
+### Cover
 <img width="754" height="223" alt="image" src="https://github.com/user-attachments/assets/1ef5bcfa-3dd2-4933-a6ab-8db9eb24bb6e" />
 
 The majority of people were happy with the amount of cover in the level but people the rest of the reviewers were spilt on wanting more vertical and horizontal cover. To add to the issue of horizontal cover, I will add and create more objects to use as cover in the main building. To deal with the vertical cover issue, by creating moving panels, this should help cover players from vertical/diagonal attacks. 
@@ -75,10 +87,6 @@ The majority of people were happy with the amount of cover in the level but peop
 
 The question on where people wanted cover to be increased resulted in more people wanting cover to be outside. I plan to focus adding cover in this area.
 There was also a point made to increase cover in the underground area. I have wanted to expand this tunnel area by adding another point of entry/exit, adding a corner to the tunnel allowing players to take cover with additional boxes to possibly hide behind.
-
-<img width="746" height="234" alt="image" src="https://github.com/user-attachments/assets/df738a01-7880-4589-b706-7ec1608cc515" />
-
-42% of people had said they had mostly stayed in the main room with 53% explorer other areas. 60% of those people tried to look everywhere. This data tells me that people want to explore the level and mostly find it easy to navigate. From this, I could make it clearer that there are other rooms to explore and where they are. I could use decal to highlight the entrances to the other rooms.
 
 ### Storage Area
 
