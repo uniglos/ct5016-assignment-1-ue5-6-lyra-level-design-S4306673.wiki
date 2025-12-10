@@ -28,6 +28,12 @@ In the second spawn location, similarly to spawn 1, have a room allocated to spa
 
 ### Mechanical Arms
 
+## Cover
+
+### Metal Panels
+
+## Lorries
+
 ## Underground
 
 # Feedback Response
