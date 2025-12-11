@@ -72,11 +72,14 @@ On the far side of the walkways, there is a grenade launcher as this is a far aw
 Similar to how the metal panels move, the lift follows a spline to raise and lower. I programmed to move along the timeline at a staggered rate to represent a malfunctioning element with the lift breaking down part way. I feel this would be better to use than teleporters as I don't want to overuse them.
 
 ## Decals
-<img width="499" height="426" alt="image" src="https://github.com/user-attachments/assets/49563b6a-a8b0-4ad0-b517-12c181dd9d61" />
 
 <img width="855" height="294" alt="image" src="https://github.com/user-attachments/assets/135746e2-8ff2-49f4-95a8-f7a0cfbe4fd0" />
 
 I have used decals to create signs around my level, highlighting entrances to rooms such as the storage area, laboratory or exits using a fire exit sign.
+
+<img width="499" height="426" alt="image" src="https://github.com/user-attachments/assets/49563b6a-a8b0-4ad0-b517-12c181dd9d61" />
+
+One of the decal signs I have used is a "Days without incident" sign starting at a high number, after 30 second (an amount of time I feel likely to have a fight start with enough time for people to notice the original sign). After this time, the decal will fade with another decal on the layer underneath with the number underneath saying 0 as the incident has occurred. 
 
 <img width="1164" height="626" alt="image" src="https://github.com/user-attachments/assets/5d03d29f-8d26-4e48-9c9c-94c17067ac03" />
 
