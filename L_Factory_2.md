@@ -27,6 +27,7 @@ As another spawn location, I added a storage room. In my storage room, I have cr
 <img width="1031" height="823" alt="image" src="https://github.com/user-attachments/assets/f4ec386c-fc99-43ba-8797-cd0da46fca92" />
 
 <img width="1021" height="987" alt="image" src="https://github.com/user-attachments/assets/ea995cb8-617a-40b1-ae31-5fb369e69c5b" />
+
 ### Assembly Line
 <img width="683" height="585" alt="image" src="https://github.com/user-attachments/assets/80be961a-c7ba-48b0-9769-ca3d78e7bd10" />
 
@@ -35,14 +36,14 @@ I have expanded my assembly line by forming the assembly line into a circle with
 ## Underground
 <img width="976" height="783" alt="image" src="https://github.com/user-attachments/assets/fd80e26f-e2bc-4328-8716-be1d774d45e4" />
 
-corner
+The underground had been said to not have much cover, so to add to this, I created another entrance into the tunnel with another passage way connecting to the existing tunnel at a perpendicular angle. This should provide cover around the corners as well as allowing another entrance closer to the Laboratory.
 
 ## Lift
 <img width="735" height="565" alt="image" src="https://github.com/user-attachments/assets/d5d15ce5-a44c-4bdf-a595-7aaaeb278e35" />
 
 <img width="557" height="394" alt="image" src="https://github.com/user-attachments/assets/9f706afa-d0b8-478a-8de3-aaf8c4c02466" />
 
-changed from stairs
+The stairs were too small and tight. It was harder than it needed to be for players to head up to the assembly line level. To work around this, I swapped the stairs out for a teleporter lift, taking you up to a platform walkway along side the assembly line you could jump to.
 
 # Feedback from Playtest 2
 
