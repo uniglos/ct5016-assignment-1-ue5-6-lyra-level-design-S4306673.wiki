@@ -10,34 +10,27 @@ In my new floor plan, I have moved the laboratory around the building and change
 ### Laboratory Spawn
 <img width="879" height="375" alt="image" src="https://github.com/user-attachments/assets/805b8c7b-871c-4700-9000-579e0f33542a" />
 
-teleporter to observatory, random teleporter
+The changes I made to the Laboratory spawn room were swapping the stairs out for teleporters as they will be easier for players to use and nearer the spawn as a more obvious second exit. I added a testing area to the end of the room and placed a teleporter with a portal generator. This teleporter is supposed to be "malfunctioning" as it will take you to a random portal as opposed to the other portals with are connected to one other.
 
 ### Cargo Containers
 <img width="866" height="631" alt="image" src="https://github.com/user-attachments/assets/73c40616-ecff-4212-8ec0-911d00d6c443" />
 
-text
+Due to feedback stating the outside was missing environment, I added cargo containers as a spawn point with more leading to the building and towards the centre. Some of these cargo containers which have health or weapons inside for the players spawning there. I have a cargo container at an angle against another allowing a passage to the top of the containers for players to attack from a height. Additionally, there are some containers on top of others for higher cover.
+
+<img width="1326" height="784" alt="image" src="https://github.com/user-attachments/assets/a3c1b07e-0312-4135-8d1e-7484f96c5d69" />
 
 ### Storage
 <img width="919" height="628" alt="image" src="https://github.com/user-attachments/assets/370d15c5-d8b6-4d2b-8063-6b3194c20058" />
 
-sm_storageshelves
+As another spawn location, I added a storage room. In my storage room, I have created a static mesh for a shelf unit with boxes and cylinders on to represent a storage shelf you might in a warehouse. I created gaps on these shelves on the bottom shelf to allow players to crouch and move through the shelves and one gap on the middle shelf to place a health or weapon pick up. To improve travel across the shelves, I have placed planks to get to one of the weapons and one as a ramp to get up to the top.
+ 
 <img width="1031" height="823" alt="image" src="https://github.com/user-attachments/assets/f4ec386c-fc99-43ba-8797-cd0da46fca92" />
 
-ramps
-
+<img width="1021" height="987" alt="image" src="https://github.com/user-attachments/assets/ea995cb8-617a-40b1-ae31-5fb369e69c5b" />
 ### Assembly Line
 <img width="683" height="585" alt="image" src="https://github.com/user-attachments/assets/80be961a-c7ba-48b0-9769-ca3d78e7bd10" />
 
-expanded, slope
-
-## Weapon Positions
-<img width="802" height="780" alt="image" src="https://github.com/user-attachments/assets/f4c3f59c-2516-49ee-b121-3b2429e80279" />
-
-<img width="1326" height="784" alt="image" src="https://github.com/user-attachments/assets/a3c1b07e-0312-4135-8d1e-7484f96c5d69" />
-
-<img width="1021" height="987" alt="image" src="https://github.com/user-attachments/assets/ea995cb8-617a-40b1-ae31-5fb369e69c5b" />
-
-lorry, cargo, storage shelf, 
+I have expanded my assembly line by forming the assembly line into a circle with a slope connecting the two levels in addition to the teleporters. 
 
 ## Underground
 <img width="976" height="783" alt="image" src="https://github.com/user-attachments/assets/fd80e26f-e2bc-4328-8716-be1d774d45e4" />
