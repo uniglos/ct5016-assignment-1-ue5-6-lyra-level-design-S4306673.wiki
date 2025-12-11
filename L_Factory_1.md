@@ -42,33 +42,36 @@ Using brush objects, I created a mechanical arm which I turned into a static mes
 ### Vat
 <img width="1543" height="749" alt="image" src="https://github.com/user-attachments/assets/5c7112b5-4c5a-484b-a780-98fa8a8728f3" />
 
-text
+I used large chemicals vats made from cylinders to act has cover. This should divide part of the ground area to make battles more fair with something to hid behind. These will also house health pick ups in the smaller ones and a weapon pick up in the large, middle one with jump pads for easier entry and exit.
 
 ### Forklift
 <img width="884" height="327" alt="image" src="https://github.com/user-attachments/assets/8fd32fd1-f2a3-427d-88ec-5cd158a59125" />
 
-I chose to include forklifts as they fit the theme. These provide cover across the main floor area to aid players in closer combat.
+I chose to include forklifts as they fit the theme. These provide cover across the main floor area to aid players in closer combat. These have auto-convex colliders to allow players to stand on the forklift.
 
 ### Metal Panels
 <img width="1325" height="522" alt="image" src="https://github.com/user-attachments/assets/36347797-20b7-4006-89ed-da13d14d8ec6" />
 
-text
+I have added metal panels along rails that will provide cover along the assembly line. In future iterations, I plan to get these to move along the rails using blueprints, creating temporary moving cover. 
 
 ## Lorries
 <img width="907" height="419" alt="image" src="https://github.com/user-attachments/assets/6cc38342-2b6f-419e-a1bf-ece0ae09d147" />
 
-text
+I have created lorry static meshes to use as an opening to the outside. One of these houses a weapon pick up and another has a health pick up. The lorries are at different depths through the loading bays to emulate the lorries arriving or leaving. This also provides a bit of cover to hid behind as you walk past.
+
 ## Underground
+
+When testing my level, I found it easy to shoot people from the observation area so I added a path to get across the main ground out of view by creating an underground tunnel leading from one side to the other.
 
 ### Entrance
 <img width="899" height="535" alt="image" src="https://github.com/user-attachments/assets/ed6e9908-7385-4abb-bbad-a86ed017d647" />
 
-text 
+Using a few subtractive cuboids and adding some stairs I created the entrance to the tunnel, as well as a hole in the ceiling to jump down into halfway.
 
 ### Tunnel
 <img width="589" height="526" alt="image" src="https://github.com/user-attachments/assets/a8d76d4b-6db6-4e35-8678-d97a7acd5275" />
 
-text
+Inside the tunnel, I have a couple boxes to use as cover in case a player runs into another player in the tunnel to provide a fairer fight. There is also a health pick up either side of the tunnel to avoid people being easily killed when they enter, and a shotgun pick up in the centre to provide an edge to the quickest player.
 
 # Feedback Response
 ## Theme
