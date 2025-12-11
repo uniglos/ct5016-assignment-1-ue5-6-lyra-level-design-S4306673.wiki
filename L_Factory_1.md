@@ -59,6 +59,8 @@ I have added metal panels along rails that will provide cover along the assembly
 
 I have created lorry static meshes to use as an opening to the outside. One of these houses a weapon pick up and another has a health pick up. The lorries are at different depths through the loading bays to emulate the lorries arriving or leaving. This also provides a bit of cover to hid behind as you walk past.
 
+<img width="802" height="780" alt="image" src="https://github.com/user-attachments/assets/f4c3f59c-2516-49ee-b121-3b2429e80279" />
+
 ## Underground
 
 When testing my level, I found it easy to shoot people from the observation area so I added a path to get across the main ground out of view by creating an underground tunnel leading from one side to the other.
