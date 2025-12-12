@@ -1,3 +1,10 @@
+# Theme
+My original theme was a factory with an assembly line and objects moving across the room.
+This was inspired from the Geonosis Droid Factory from Star Wars: Attack of the Clones
+This later transformed into a broken down factory with the factory equipment malfunctioning.
+
+<img width="600" height="480" alt="White   Brown Aesthetic Moodboard Photo Collage" src="https://github.com/user-attachments/assets/3dd0c40f-2d3f-4b17-a311-317b92815699" />
+
 # Floor plan 1:
 
 <img width="600" height="400" alt="Floor plan 1" src="https://github.com/user-attachments/assets/5d65d08d-b332-4034-a028-3328d501422d" />
