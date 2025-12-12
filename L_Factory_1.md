@@ -1,6 +1,6 @@
 # Floor plan 1:
 
-<img width="1500" height="800" alt="Floor plan 1" src="https://github.com/user-attachments/assets/5d65d08d-b332-4034-a028-3328d501422d" />
+<img width="600" height="400" alt="Floor plan 1" src="https://github.com/user-attachments/assets/5d65d08d-b332-4034-a028-3328d501422d" />
 
  In my first design of my level, I had a single factory room with a raise assembly line and stairs to access them. As well as an office room and lab off-side for spawning. I planned for large vats to be placed in the middle of the room to provide cover against fire.
 
