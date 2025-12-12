@@ -1,12 +1,16 @@
 # Floor Plan 3
 
+## Node Map
+
 <img width="600" height="350" alt="L_Factory_3 Node Map" src="https://github.com/user-attachments/assets/0fe951e9-79d9-418b-8499-052324b48a7f" />
 
 <img width="600" height="350" alt="L_Factory_3 Node Map Level 1" src="https://github.com/user-attachments/assets/e2d2f612-f2e3-4fb1-bf75-948b3f0c3ac0" />
 
 <img width="600" height="350" alt="L_3 Storage Room" src="https://github.com/user-attachments/assets/a16cac04-c7b9-4faf-b94b-3ecac2b0e59d" />
 
-## Node Map
+## Factory Loading Bay and Outside Moodboard
+
+<img width="800" height="500" alt="Beige   Grey Aesthetic Moodboard Photo Collage (1)" src="https://github.com/user-attachments/assets/5bdbbf9e-1c03-41c4-a9a0-ede735b1a5b4" />
 
 # Third Iteration
 ## Spawners
