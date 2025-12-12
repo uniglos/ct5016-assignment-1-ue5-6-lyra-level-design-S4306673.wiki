@@ -1,6 +1,6 @@
 # Floor Plan 2
 
-<img width="1427" height="834" alt="image" src="https://github.com/user-attachments/assets/91816843-497d-46ae-8791-373fa7f6de0e" />
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/91816843-497d-46ae-8791-373fa7f6de0e" />
 
 In my new floor plan, I have moved the laboratory around the building and changed the stairs to teleporter for easier access. I've added a storage area for an addition spawn area and point of battle. I have also drawn an underground pathway to avoid being shot from above.
 
