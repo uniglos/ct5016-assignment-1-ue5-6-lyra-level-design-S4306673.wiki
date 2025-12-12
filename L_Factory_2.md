@@ -4,6 +4,10 @@
 
 In my new floor plan, I have moved the laboratory around the building and changed the stairs to teleporter for easier access. I've added a storage area for an addition spawn area and point of battle. I have also drawn an underground pathway to avoid being shot from above.
 
+## Storage Moodboard
+
+<img width="800" height="500" alt="Beige   Grey Aesthetic Moodboard Photo Collage" src="https://github.com/user-attachments/assets/fcc54516-0a53-422f-b0a9-e87ab834b48e" />
+
 # Second Iteration
 
 ## Spawners
